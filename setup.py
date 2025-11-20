@@ -35,9 +35,9 @@ ROOT = os.path.abspath(os.path.dirname(__file__))
 TORCH_ROOT = os.path.dirname(torch.__file__)
 
 print("Configuration:")
-USE_NCCL = flag_enabled("USE_NCCL", True)
-USE_NCCLX = flag_enabled("USE_NCCLX", True)
-USE_GLOO = flag_enabled("USE_GLOO", True)
+USE_NCCL = flag_enabled("USE_NCCL", False)
+USE_NCCLX = flag_enabled("USE_NCCLX", False)
+USE_GLOO = flag_enabled("USE_GLOO", False)
 USE_RCCL = flag_enabled("USE_RCCL", False)
 USE_RCCLX = flag_enabled("USE_RCCLX", False)
 

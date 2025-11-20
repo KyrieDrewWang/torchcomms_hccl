@@ -6,9 +6,9 @@ set(CMAKE_VERBOSE_MAKEFILE ON)
 set(FETCHCONTENT_BASE_DIR "build/fetchcontent")
 
 # Options
-option(USE_NCCL "Whether to build NCCL or not" ON)
-option(USE_NCCLX "Whether to build NCCLX or not" ON)
-option(USE_GLOO "Whether to build Gloo or not" ON)
+option(USE_NCCL "Whether to build NCCL or not" OFF)
+option(USE_NCCLX "Whether to build NCCLX or not" OFF)
+option(USE_GLOO "Whether to build Gloo or not" OFF)
 option(USE_RCCL "Whether to build RCCL or not" OFF)
 option(USE_RCCLX "Whether to build RCCLX or not" OFF)
 message(STATUS "  USE_NCCL : ${USE_NCCL}")
